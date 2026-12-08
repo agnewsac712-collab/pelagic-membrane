@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="潮汐紀年。從溺水廢墟開始的雙語世界觀序章。">
+<title>潮汐紀年 · Tidal Era</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f2f6ef;background:#041214;font-family:Georgia,"Noto Serif TC","Songti TC",serif}body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 40%,#2e615e 0%,transparent 57%),linear-gradient(165deg,#071719 28%,#256061 48%,#071b22 70%,#02090c);opacity:.68;z-index:-2}body::after{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(178deg,transparent 0 13px,#94d8ca0c 15px,transparent 19px);mask-image:linear-gradient(transparent 30%,#000 54%,transparent 90%);z-index:-1}
+button{font:inherit;color:inherit;cursor:pointer;background:#071b20;border:1px solid #80aaa3;padding:.65rem 1.1rem;border-radius:2px}button:hover{background:#23494a}button:focus-visible{outline:2px solid #dfefca;outline-offset:5px}
+.cover{min-height:100svh;display:grid;place-content:center;text-align:center;padding:2rem}.cover h1{font-size:clamp(3rem,10vw,8rem);letter-spacing:.18em;margin:1rem 0 0;text-indent:.18em;font-weight:400;text-shadow:0 4px 36px #000}.subtitle{font-size:clamp(1rem,3vw,1.65rem);letter-spacing:.42em;text-indent:.42em;text-transform:uppercase;color:#cbdfd4;margin:1rem 0 3rem}.eyebrow{color:#c5d9d1;letter-spacing:.24em;font-size:.9rem}.cover button{justify-self:center}.reader{position:fixed;inset:0;overflow:auto;overscroll-behavior:contain;mask-image:linear-gradient(transparent,#000 14%,#000 83%,transparent);scrollbar-width:none;background:#04121495}.reader::-webkit-scrollbar{display:none}
+article{margin:auto;max-width:73rem;padding:58svh clamp(1.25rem,6vw,5rem) 35svh}.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,5vw,4.5rem);margin:0 0 clamp(3rem,9vw,6.8rem);align-items:start}.pair p{margin:0;font-size:clamp(1.08rem,1.9vw,1.32rem);line-height:1.95}.pair [lang=en]{color:#d5e7e2;line-height:1.7}.closing{text-align:center;padding-top:4svh}.closing h2{font-size:clamp(2.8rem,8vw,6rem);font-weight:400;margin:0;letter-spacing:.12em;text-indent:.12em}.closing .subtitle{margin-bottom:0}.controls{position:fixed;inset:auto 0 0;display:flex;justify-content:center;gap:.55rem;flex-wrap:wrap;padding:2rem 1rem max(1rem,env(safe-area-inset-bottom));background:linear-gradient(transparent,#020a0cee 70%)}[hidden]{display:none!important}.progress{position:fixed;top:0;left:0;width:100%;height:2px;appearance:none;border:0;background:transparent}.progress::-webkit-progress-bar{background:transparent}.progress::-webkit-progress-value{background:#a7d7cb}.progress::-moz-progress-bar{background:#a7d7cb}
+@media(max-width:640px){.pair{grid-template-columns:1fr;gap:.8rem}.pair [lang=en]{border-left:1px solid #80aaa3;padding-left:.85rem}.controls button{font-size:.9rem;padding:.55rem .7rem}}
+</style>
+<body>
+<main class="cover" id="cover">
+<div class="eyebrow">序章 <span lang="en"> / PROLOGUE</span></div>
+<h1>潮汐紀年</h1>
+<p class="subtitle" lang="en">Tidal Era</p>
+<button id="start">播放序章 <span lang="en">/ Play prologue</span></button>
+</main>
+<div class="reader" id="reader" tabindex="0" aria-label="雙語序章 / Bilingual prologue" hidden>
+<article>
+<div class="pair"><p>沒有人能夠準確說出，災難究竟始於哪一天。</p><p lang="en">No one can say exactly which day the disaster began.</p></div>
+<div class="pair"><p>它並非一場突如其來的海嘯，也不是某次足以被載入史冊的地質異變。它是一場持續性的、全球規模的環境災變。海平面不斷抬升，氣候系統趨於失序，地表環境發生不可逆轉的改變。</p><p lang="en">There was no sudden tsunami, no geological upheaval that could be marked in the history books. It was an environmental catastrophe that unfolded across the planet. Seas kept rising, climate systems fell into disarray, and the surface of the Earth changed irreversibly.</p></div>
+<div class="pair"><p>人類曾經熟悉的世界，在漫長的侵蝕中逐漸失去了原有的形態。</p><p lang="en">Over years of erosion, the world people had once known slowly lost its shape.</p></div>
+<div class="pair"><p>沿海城市相繼沉沒，交通網絡被切斷，曾經連接不同地域的道路、鐵路與基礎設施逐一失效。高樓的頂部成為新的海上孤島，地下空間被永久封存，地圖上那些曾經清晰的邊界，也逐漸失去了實際意義。</p><p lang="en">Coastal cities sank one after another. Transport networks were severed, and the roads, railways, and infrastructure that once linked regions failed one by one. The tops of towers became islands. Underground spaces were sealed away forever. The once-clear borders on maps gradually ceased to matter.</p></div>
+<div class="pair"><p>人們後來將那片被海水覆蓋的舊世界稱為<strong>「溺水廢墟」</strong>。陸地不再是人類生活的默認場所。</p><p lang="en">People would come to call the old world beneath the sea the <strong>Drowned Ruins</strong>. Land was no longer where human life was assumed to take place.</p></div>
+<div class="pair"><p>但人類並未就此消失。</p><p lang="en">But humanity did not disappear.</p></div>
+<div class="pair"><p>在漫長的災後時期，倖存者開始學習如何在海洋中生活。最初，人們只是將廢棄船舶、漂浮設施與殘存的建築材料拼接起來，搭建臨時避難所。那些漂浮在海面上的聚落，最初沒有名字，也沒有規劃。它們唯一的共同目標，是讓更多的人活過下一個潮汐週期。</p><p lang="en">In the long aftermath, survivors began to learn how to live at sea. At first, they pieced together abandoned vessels, floating structures, and salvaged building materials to make temporary shelters. These settlements had no names and no plans. Their one shared purpose was to help more people live through the next cycle of tides.</p></div>
+<div class="pair"><p>然而，人們很快意識到，臨時的生存措施並不足以支撐一個長期存在的社會。海水似乎沒有停歇的意思。潮汐、風暴與持續變化的環境不斷侵蝕著人們賴以生存的空間。</p><p lang="en">People soon realised that makeshift shelters alone could not sustain a society. The sea showed no sign of relenting. Tides, storms, and a continually changing environment kept wearing away the spaces people depended on.</p></div>
+<div class="pair"><p>直到某一天，一種此前從未被記錄過的新物質進入了人類的視野——遠洋膜<strong> Pelagic Membrane。</strong></p><p lang="en">Then one day, people came across a substance no one had ever documented before. It came to be known as the <strong>Pelagic Membrane</strong>.</p></div>
+<div class="pair"><p>人們開始利用這種新物質進行造牆、連接，這種新物質催生出許多新的居住空間、生活模式，在一片不斷變化的海面上，搭建出身體與身體間、身體與環境間的不同連結。</p><p lang="en">People used the substance to build walls and join structures. It gave rise to new dwelling spaces and ways of living. On the shifting surface of the sea, it made new connections possible between bodies and between bodies and their surroundings.</p></div>
+<div class="pair"><p>沒有固定的疆界，沒有永恆的道路，也沒有一塊能夠被所有人稱作故鄉的土地。聚落隨著洋流遷移，資源沿著潮汐流動，人們開始學習與海洋協商，而不再只是試圖征服它。</p><p lang="en">There were no fixed borders, no permanent roads, and no single land everyone could call home. Settlements migrated with the currents, and resources moved with the tides. People began to learn how to negotiate with the ocean, letting go of the impulse to conquer it.</p></div>
+<div class="pair"><p>多年以後，一個事實終於被大多數倖存者所接受：</p><p lang="en">Years later, most survivors had finally come to accept one fact.</p></div>
+<div class="pair"><p><strong>人類或許能夠重建文明，但再也無法重建那個曾經以大陸為中心的世界。</strong></p><p lang="en"><strong>Humanity might rebuild civilisation, but it could never rebuild the world that had once centred on the continents.</strong></p></div>
+<div class="pair"><p>於是，在某年，由各漂浮聚落的代表共同商議，舊有的紀年方式被正式廢止。</p><p lang="en">And so, in a year left unnamed, representatives of the floating settlements met and formally abolished the old system of reckoning time.</p></div>
+<div class="pair"><p>人們不再以陸地文明的終結作為時間的終點，也不再將此後的歲月簡單地稱作災後時代。</p><p lang="en">The end of civilisation on land would no longer mark the end of time. The years that followed would have a name of their own.</p></div>
+<div class="pair"><p>他們決定，以新的方式記錄歷史。</p><p lang="en">They decided to record history in a new way.</p></div>
+<div class="pair"><p>一個新的紀年概念由此誕生——</p><p lang="en">And so a new way of reckoning the years was born.</p></div>
+<section class="closing"><h2>潮汐紀年</h2><p class="subtitle" lang="en">Tidal Era</p></section>
+</article></div>
+<progress class="progress" id="progress" max="1" value="0" aria-label="播放進度 / Playback progress" hidden></progress>
+<nav class="controls" id="controls" aria-label="播放控制 / Playback controls" hidden>
+<button id="toggle"></button><button id="restart">重播 / Replay</button><button id="back">封面 / Cover</button>
+</nav>
+<script>
+const byId = id => document.getElementById(id);
+const [cover, reader, controls, progress, start, toggle, restart, back] =
+  ['cover','reader','controls','progress','start','toggle','restart','back'].map(byId);
+const motion = matchMedia('(prefers-reduced-motion: reduce)');
+let playing = false, frame = 0, position = 0, lastTime = null;
+const limit = () => reader.scrollHeight - reader.clientHeight;
+function setPlaying(value) {
+  cancelAnimationFrame(frame);
+  playing = value;
+  toggle.textContent = value ? '暫停 / Pause' : '播放 / Play';
+  if (!value) return;
+  if (reader.scrollTop >= limit() - 1) reader.scrollTop = 0;
+  position = reader.scrollTop;
+  lastTime = null;
+  frame = requestAnimationFrame(tick);
+}
+function tick(now) {
+  if (lastTime !== null) {
+    const speed = innerWidth <= 640 ? 32 : 28;
+    position += Math.min(now - lastTime, 50) * speed / 1000;
+    reader.scrollTop = Math.min(position, limit());
+  }
+  if (position >= limit()) {
+    setPlaying(false);
+    return;
+  }
+  lastTime = now;
+  frame = requestAnimationFrame(tick);
+}
+function begin() {
+  cover.hidden = true;
+  reader.hidden = controls.hidden = progress.hidden = false;
+  reader.scrollTop = 0;
+  progress.value = 0;
+  reader.focus({preventScroll:true});
+  setPlaying(!motion.matches);
+}
+start.onclick = restart.onclick = begin;
+toggle.onclick = () => setPlaying(!playing);
+back.onclick = () => {
+  setPlaying(false);
+  reader.hidden = controls.hidden = progress.hidden = true;
+  cover.hidden = false;
+  start.focus();
+};
+reader.addEventListener('scroll', () => { progress.value = reader.scrollTop / Math.max(1, limit()); });
+for (const event of ['wheel','touchstart']) {
+  reader.addEventListener(event, () => { if (playing) setPlaying(false); }, {passive:true});
+}
+reader.addEventListener('keydown', event => {
+  if (event.code === 'Space' && !motion.matches) {
+    event.preventDefault();
+    setPlaying(!playing);
+  }
+  if (['ArrowUp','ArrowDown','PageUp','PageDown','Home','End'].includes(event.key) && playing) setPlaying(false);
+});
+document.addEventListener('keydown', event => { if (event.key === 'Escape' && !reader.hidden) back.click(); });
+</script>
+</body>
+</html>
